@@ -1,0 +1,9 @@
+bin/
+obj/
+service-account.json
+credentials.json
+tokens/
+temp/
+publish/
+service-account.json.bak
+cache/
